@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Samen",
-  "short_name": "Samen",
+  "name": "Home",
+  "short_name": "Home",
   "description": "Boodschappen, recepten en planning.",
   "lang": "nl",
   "start_url": "./index.html",
