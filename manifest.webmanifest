@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Home",
-  "short_name": "Home",
+  "name": "Knor",
+  "short_name": "Knor",
   "description": "Boodschappen, recepten en planning.",
   "lang": "nl",
   "start_url": "./index.html",
